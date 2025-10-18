@@ -1,0 +1,62 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        padding: 10px;
+      }
+      .box {
+        background-color: lightblue;
+        margin-bottom: 10px;
+        padding: 10px;
+      }
+
+      /* Task 1: Hide .box-1 */
+      .box-1 {
+        display: none;
+      }
+
+      /* Task 2: .box-2 should occupy only required space */
+      .box-2 {
+        display: inline; /* inline elements take only required width */
+      }
+
+
+      /* Task 3: .box-3 should occupy entire width */
+      .box-3 {
+        display: block;
+        width: 100%;
+      }
+
+      /* Task 4: .box-4 should occupy only required width + margin top/bottom 50px */
+      .box-4 {
+        display: inline-block;
+        margin: 50px 0;
+      }
+
+      /* Task 5: .container .col → show boxes in a row one after another */
+      .container .col {
+        display: inline-block;
+        background-color: lightcoral;
+        margin-bottom: 10px;
+        border: 1px solid black;
+        width: 30%; /* optional: control width */
+        vertical-align: top;
+      }
+
+      /* Task 6: .container-2 .col → display in a row, wrap to next line if needed (no overlap) */
+      .container-2 {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px; /* adds space between items */
+      }
+      .container-2 .col {
+        background-color: teal;
+        margin-bottom: 10px;
+        padding: 10px;
+        border: 1px solid black;
+        flex: 1 1 30%; /* allows wrapping */
+        color: white;
+      }
+   
